@@ -22,7 +22,7 @@ Most weather apps show raw numbers and complex charts without telling you what t
 
 ## How to Use
 
-1. Open the live web app: `https://<your-username>.github.io/<your-repo-name>/`
+1. Open the live web app: `https://mdrahan.github.io/Nova_Weather_Aurelius/`
 2. Type any city name (e.g., *Dhaka*, *London*, *Zurich*, *Cambridge*) into the search box and select the matching location from the dropdown—or click **Get Weather**.
 3. Read **Aurelius' briefing** at the top, inspect **Today**, **Tomorrow**, and the **7-day outlook**, and check the **Planning Scores** at the bottom.
 4. Click **Add to favorites** to pin frequently checked cities for one-tap access.
