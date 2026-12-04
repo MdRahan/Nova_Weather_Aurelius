@@ -2,7 +2,7 @@
 
 **Nova Weather** is a zero-dependency, browser-based weather guide featuring **Aurelius**—a conversational weather assistant built to turn raw meteorological forecasts into clear, everyday briefings and practical planning advice.
 
-**Live App:** `https://<your-username>.github.io/<your-repo-name>/`
+**Live App:** `https://mdrahan.github.io/Nova_Weather_Aurelius/`
 
 ---
 
