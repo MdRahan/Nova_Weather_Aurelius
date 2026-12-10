@@ -47,7 +47,7 @@ Because Nova Weather is a static client-side web app, you can run it anywhere:
 
 ---
 
-## Author
+## Developer
 
 Developed by **Md Rakibul Islam Rahan** (2026)
 
